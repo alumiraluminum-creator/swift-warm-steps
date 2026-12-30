@@ -19,6 +19,14 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Verify site content before deployment
+        run: |
+          test -s index.html
+          grep -q '<title>Swift Warm Steps and Human Truth' index.html
+          grep -q 'data-page="videos"' index.html
+          grep -q 'data-page="articles"' index.html
+          grep -q 'data-page="assessment"' index.html
+          test -s study/mental-catalog-foundation.md
       - name: Configure Pages
         uses: actions/configure-pages@v5
         with:
