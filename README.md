@@ -1,30 +1,39 @@
-# Swift Warm Steps
+# Swift Warm Steps and Human Truth
 
-**A first interactive Arabic RTL prototype** for Swift Warm Steps — نحو التوازن، خطوة بخطوة.
+**كتالوج العقل الواعي** — مشروع معرفي تفاعلي باللغة العربية، يجمع بين الدراسة والمقالات والفيديوهات والتقييم الذاتي الاستكشافي.
 
-## Included in this first build
-- Responsive Arabic RTL home screen.
-- Baseline self-reflection flow (6 items).
-- Optional social self-assessment (12 items across 6 dimensions).
-- Descriptive social profile with dimension scores and transparent evidence provenance.
-- Rules-based next-step suggestion.
-- Local browser persistence, JSON export, and local deletion.
+## أقسام الموقع الحالية
 
-## Scientific status — important
-The question items and scoring in this prototype are exploratory product-development material, **not a validated psychometric instrument**. They are not a standardized scale, clinical assessment, or diagnosis. The dimensions draw on established interpersonal competence and perceived social support concepts, but the items and scoring require expert review, cognitive interviews, pilot testing, reliability and validity analysis, subgroup fairness checks, and calibration before any scientific validity claim.
+1. **الفيديوهات:** مساحة مخصصة لريلز وحلقات المشروع. تظهر حاليًا موضوعات الحلقات المخطط لها دون روابط وهمية؛ تضاف روابط الفيديو عند نشرها.
+2. **المقالات والكتاب:** مقالات تأسيسية متتابعة قابلة للتجميع لاحقًا في كتاب واحد.
+3. **التقييمات والدراسة:** تقييم ذاتي أولي من 47 عبارة موزعة على 9 محاور: الانتباه، الذاكرة وتنظيم المعلومات، ضبط الاستجابة، المرونة المعرفية، ما وراء المعرفة ومعايرة الثقة، الصدق مع الذات، الضغط واستهلاك الموارد، التأثير الاجتماعي والمسؤولية، والتطبيق والتطور الواعي.
 
-## Privacy
-Answers are stored in browser localStorage only. This version does not send assessment data to a server or analytics provider. Do not enter identifying or highly sensitive information. Users can export or delete locally stored data.
+## الدراسة التأسيسية
 
-## Run locally
-Open index.html directly, or serve this folder with any static web server.
+الملف `study/mental-catalog-foundation.md` يتضمن:
+- الرؤية والمنهج.
+- خريطة أدوات العقل والوظائف التنفيذية.
+- شرح «بطارية العقل» باعتبارها استعارة للموارد والجهد المعرفي.
+- التمييز بين الخطأ والكذب والخداع الذاتي والتحيز والوهم.
+- بنك الأسئلة الأولي ومواقف تطبيقية.
+- المبادئ المنهجية ومراجع تأسيسية.
 
-## Deploy
-The GitHub Actions workflow in .github/workflows/deploy.yml builds and publishes the static site to GitHub Pages on pushes to main. In the repository settings, set **Pages → Build and deployment → Source: GitHub Actions** if it is not already selected.
+## الحالة العلمية
 
-## Roadmap
-1. Expert review and formal assessment specification.
-2. Consent and secure account/backend architecture before collecting any server-side user data.
-3. Psychometric validation and fairness testing.
-4. Longitudinal follow-up and outcome measurement.
-5. Ethical service matching based on explicitly expressed needs and user consent.
+الأسئلة والدرجات في هذا الإصدار **استكشافية وغير معتمدة سيكومتريًا**. ليست مقياسًا معياريًا أو تقييمًا سريريًا أو تشخيصًا. لا ينتج الموقع درجة كلية لمستوى الوعي ولا يصنف الأشخاص إلى مراحل ثابتة. يلزم تحكيم متخصص، ومقابلات معرفية، وتجريب، وتحليل الثبات والصدق، وفحص العدالة بين الفئات، قبل أي ادعاء علمي أو استخدام مهني.
+
+## الخصوصية
+
+تُحفظ إجابات التقييم في `localStorage` على جهاز المستخدم فقط، ولا يرسل هذا الإصدار بيانات التقييم إلى خادم أو مزود تحليلات. يتيح الموقع تصدير الإجابات في ملف JSON. لا تدخل معلومات تعريفية أو شديدة الحساسية.
+
+## التشغيل والنشر
+
+افتح `index.html` مباشرة أو استخدم خادم ملفات ثابت. يقوم GitHub Actions بنشر الموقع إلى GitHub Pages عند الدفع إلى الفرع الرئيسي، وفق إعدادات المستودع.
+
+## مراجع تأسيسية مختارة
+
+- Diamond (2013), *Executive Functions*, Annual Review of Psychology. https://doi.org/10.1146/annurev-psych-113011-143750
+- Badre (2025), *Cognitive Control*, Annual Review of Psychology. https://doi.org/10.1146/annurev-psych-022024-103901
+- Winne & Azevedo (2022), *Metacognition and Self-Regulated Learning*, Cambridge Handbook of the Learning Sciences.
+- Dörrenbächer-Ulrich & Bregulla (2024), *The Relationship Between Self-Regulated Learning and Executive Functions—a Systematic Review*. https://doi.org/10.1007/s10648-024-09932-8
+- Butterworth, Trivers & von Hippel (2022), *The better to fool you with: Deception and self-deception*. https://doi.org/10.1016/j.copsyc.2022.101385
